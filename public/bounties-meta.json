@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-03T06:08:00.265Z",
-  "totalBounties": 102,
+  "lastUpdate": "2026-12-04T14:15:38.061Z",
+  "totalBounties": 122,
   "totalPayout": 820169,
   "byProgram": {
     "HackerOne": 11,
@@ -8,6 +8,7 @@
     "YesWeHack": 6,
     "Intigriti": 6,
     "NVD CVE Database": 30,
+    "GitHub Security Advisories": 20,
     "CISA KEV": 15,
     "Exploit-DB": 10,
     "Security News": 10,
@@ -16,10 +17,10 @@
     "Google VRP": 1
   },
   "bySeverity": {
-    "medium": 33,
-    "high": 45,
-    "low": 1,
-    "critical": 23
+    "medium": 35,
+    "high": 61,
+    "critical": 24,
+    "low": 2
   },
-  "scrapeDurationMs": 1023
+  "scrapeDurationMs": 1528
 }
