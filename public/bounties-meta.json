@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T21:54:48.242Z",
+  "lastUpdate": "2026-12-11T22:48:30.213Z",
   "totalBounties": 122,
   "totalPayout": 820169,
   "byProgram": {
@@ -17,10 +17,10 @@
     "Google VRP": 1
   },
   "bySeverity": {
-    "medium": 31,
-    "high": 63,
-    "low": 3,
-    "critical": 25
+    "medium": 46,
+    "high": 50,
+    "critical": 25,
+    "low": 1
   },
-  "scrapeDurationMs": 942
+  "scrapeDurationMs": 1292
 }
