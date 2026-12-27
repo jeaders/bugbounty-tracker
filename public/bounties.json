@@ -8,7 +8,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/twitter",
     "descrizione": "twitter public bug bounty program",
-    "dataCreazione": "2026-12-26T12:21:20.525Z",
+    "dataCreazione": "2026-12-27T12:36:02.045Z",
     "tags": [
       "public"
     ],
@@ -206,7 +206,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/amazon",
     "descrizione": "Amazon Security managed bug bounty program su Bugcrowd con payout fino a $15000",
-    "dataCreazione": "2026-12-26T12:21:19.967Z",
+    "dataCreazione": "2026-12-27T12:36:01.261Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -406,7 +406,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/ebay",
     "descrizione": "eBay Security managed bug bounty program su Bugcrowd con payout fino a $15000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -606,7 +606,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/atlassian",
     "descrizione": "Atlassian Security managed bug bounty program su Bugcrowd con payout fino a $15000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -806,7 +806,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/tesla",
     "descrizione": "Tesla managed bug bounty program su Bugcrowd con payout fino a $15000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -1006,7 +1006,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/dropbox",
     "descrizione": "Dropbox managed bug bounty program su Bugcrowd con payout fino a $12716",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -1206,7 +1206,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/wordpress",
     "descrizione": "WordPress managed bug bounty program su Bugcrowd con payout fino a $5400",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -1406,7 +1406,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/bitdefender",
     "descrizione": "Bitdefender managed bug bounty program su Bugcrowd con payout fino a $10000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -1606,7 +1606,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/rockstar",
     "descrizione": "Rockstar Games managed bug bounty program su Bugcrowd con payout fino a $10000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -1806,7 +1806,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/asana",
     "descrizione": "Asana managed bug bounty program su Bugcrowd con payout fino a $5000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -2006,7 +2006,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/programs/squarespace",
     "descrizione": "Squarespace managed bug bounty program su Bugcrowd con payout fino a $5000",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "crowdsourced",
       "verified",
@@ -2206,7 +2206,7 @@
     "assetType": "web",
     "url": "https://yeswehack.com/programs/orange",
     "descrizione": "Orange European bug bounty program su YesWeHack",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "yeswehack",
@@ -2406,7 +2406,7 @@
     "assetType": "web",
     "url": "https://yeswehack.com/programs/leboncoin",
     "descrizione": "Leboncoin European bug bounty program su YesWeHack",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "yeswehack",
@@ -2606,7 +2606,7 @@
     "assetType": "web",
     "url": "https://yeswehack.com/programs/doctolib",
     "descrizione": "Doctolib European bug bounty program su YesWeHack",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "yeswehack",
@@ -2806,7 +2806,7 @@
     "assetType": "web",
     "url": "https://yeswehack.com/programs/blablacar",
     "descrizione": "BlaBlaCar European bug bounty program su YesWeHack",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "yeswehack",
@@ -3006,7 +3006,7 @@
     "assetType": "infrastructure",
     "url": "https://yeswehack.com/programs/ovhcloud",
     "descrizione": "OVHcloud European bug bounty program su YesWeHack",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "yeswehack",
@@ -3167,7 +3167,7 @@
     "assetType": "web",
     "url": "https://yeswehack.com/programs/decathlon",
     "descrizione": "Decathlon European bug bounty program su YesWeHack",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "yeswehack",
@@ -3367,7 +3367,7 @@
     "assetType": "web",
     "url": "https://intigriti.com/programs/netflix",
     "descrizione": "Netflix European bug bounty program su Intigriti",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "intigriti",
@@ -3567,7 +3567,7 @@
     "assetType": "api",
     "url": "https://intigriti.com/programs/paypal",
     "descrizione": "PayPal European bug bounty program su Intigriti",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "intigriti",
@@ -3751,7 +3751,7 @@
     "assetType": "web",
     "url": "https://intigriti.com/programs/microsoft",
     "descrizione": "Microsoft European bug bounty program su Intigriti",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "intigriti",
@@ -3951,7 +3951,7 @@
     "assetType": "web",
     "url": "https://intigriti.com/programs/visma",
     "descrizione": "Visma European bug bounty program su Intigriti",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "intigriti",
@@ -4151,7 +4151,7 @@
     "assetType": "web",
     "url": "https://intigriti.com/programs/colruyt",
     "descrizione": "Colruyt European bug bounty program su Intigriti",
-    "dataCreazione": "2026-12-26T12:21:19.968Z",
+    "dataCreazione": "2026-12-27T12:36:01.262Z",
     "tags": [
       "european",
       "intigriti",
@@ -13198,7 +13198,7 @@
     }
   },
   {
-    "id": "edb-1798287680155-0.5876697217485802",
+    "id": "edb-1798374961685-0.29524506944177564",
     "titolo": "[remote] Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE)",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -13334,7 +13334,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.830415886930532",
+    "id": "edb-1798374961685-0.9671487233226692",
     "titolo": "[remote] PHP &gt; 5.4 - 'PHP2Shell' Remote Code Execution (RCE)",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -13470,7 +13470,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.06938485202535483",
+    "id": "edb-1798374961685-0.3003063131520818",
     "titolo": "[webapps] pizzafy-1.0 - SQL Injection (SQLi)",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -13606,7 +13606,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.6035315244598536",
+    "id": "edb-1798374961685-0.9276976986040346",
     "titolo": "[remote] South River Technologies Titan MFT Server 26.0.0 - Code Execution",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -13742,7 +13742,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.3990355643423573",
+    "id": "edb-1798374961685-0.30169295363640725",
     "titolo": "[remote] Synametrics Syncrify 6.2 - Command Execution",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -13878,7 +13878,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.6728494542650874",
+    "id": "edb-1798374961685-0.6111629289577765",
     "titolo": "[webapps] Keycloak 26.7.2 - Unauthenticated Account Takeover",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -14014,7 +14014,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.36418480758538463",
+    "id": "edb-1798374961685-0.004083968825160156",
     "titolo": "[webapps] GUnet Open eClass 3.15 - Remote Code Execution (RCE)",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -14150,7 +14150,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.24510703223454655",
+    "id": "edb-1798374961685-0.32616326865110756",
     "titolo": "[webapps] Automotive Shop Management System 1.0 - SQL Injection (SQLi)",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -14286,7 +14286,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.9102115084093356",
+    "id": "edb-1798374961685-0.35679984518332475",
     "titolo": "[remote] Edimax BR-6478AC firmware 2.20 - 'setWAN' Authenticated Command Injection",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -14422,7 +14422,7 @@
     }
   },
   {
-    "id": "edb-1798287680156-0.16622948516057479",
+    "id": "edb-1798374961685-0.39786749237637276",
     "titolo": "[remote] Exasol Database 7.1.30 - Default Credentials / Remote Code Execution (RCE)",
     "programma": "Exploit-DB",
     "payout": 0,
@@ -14558,7 +14558,7 @@
     }
   },
   {
-    "id": "rss-1798287680717-0.4592873706099445",
+    "id": "rss-1798374963479-0.3173920436767992",
     "titolo": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "programma": "Security News",
     "payout": 0,
@@ -14693,7 +14693,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.7439237690637039",
+    "id": "rss-1798374963479-0.12180795320621507",
     "titolo": "AI Attack Tools are Making Margin Calls on Tech Debt",
     "programma": "Security News",
     "payout": 0,
@@ -14828,7 +14828,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.6390921363963402",
+    "id": "rss-1798374963479-0.8389389033741319",
     "titolo": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
     "programma": "Security News",
     "payout": 0,
@@ -14963,7 +14963,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.10046076977870477",
+    "id": "rss-1798374963479-0.7189148002668535",
     "titolo": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "programma": "Security News",
     "payout": 0,
@@ -15098,7 +15098,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.6576907720636307",
+    "id": "rss-1798374963479-0.49016774618561043",
     "titolo": "Lawmakers Probe Data Security at ID Verification Firms",
     "programma": "Security News",
     "payout": 0,
@@ -15233,7 +15233,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.28787612559204234",
+    "id": "rss-1798374963479-0.2662143117478548",
     "titolo": "Student Loan Breach Exposes 2.5M Records",
     "programma": "Security News",
     "payout": 0,
@@ -15368,7 +15368,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.9544882875443015",
+    "id": "rss-1798374963479-0.6304996722416025",
     "titolo": "Watering Hole Attacks Push ScanBox Keylogger",
     "programma": "Security News",
     "payout": 0,
@@ -15503,7 +15503,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.8149592193259692",
+    "id": "rss-1798374963479-0.21359238954662696",
     "titolo": "Tentacles of &#8216;0ktapus&#8217; Threat Group Victimize 130 Firms",
     "programma": "Security News",
     "payout": 0,
@@ -15638,7 +15638,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.5008699469060782",
+    "id": "rss-1798374963479-0.20531912301169242",
     "titolo": "Ransomware Attacks are on the Rise",
     "programma": "Security News",
     "payout": 0,
@@ -15773,7 +15773,7 @@
     }
   },
   {
-    "id": "rss-1798287680718-0.3919095046807084",
+    "id": "rss-1798374963479-0.4671495508904049",
     "titolo": "Cybercriminals Are Selling Access to Chinese Surveillance Cameras",
     "programma": "Security News",
     "payout": 0,
@@ -15916,7 +15916,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/shopify",
     "descrizione": "Shopify gestisce milioni di negozi online. Focus su: XSS, IDOR, payment bypass, app vulnerabilities, admin panel access, API token leakage",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.479Z",
     "tags": [
       "shopify",
       "ecommerce",
@@ -16117,7 +16117,7 @@
     "assetType": "api",
     "url": "https://hackerone.com/paypal",
     "descrizione": "PayPal accetta bug su tutte le sue piattaforme. Focus su: payment bypass, account takeover, OAuth flaws, transaction manipulation, PII exposure",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.479Z",
     "tags": [
       "paypal",
       "payments",
@@ -16302,7 +16302,7 @@
     "assetType": "web",
     "url": "https://www.microsoft.com/en-us/msrc/bounty",
     "descrizione": "Microsoft bounty su Office 365, Azure, Teams, Windows, Bing, Edge. Reward fino a $100k per RCE su Azure",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.479Z",
     "tags": [
       "microsoft",
       "azure",
@@ -16503,7 +16503,7 @@
     "assetType": "mobile",
     "url": "https://developer.apple.com/security-bounty/",
     "descrizione": "Apple paga per bug in iOS, macOS, watchOS, tvOS, iCloud, Apple ID. Fino a $1M per lockpwn su iPhone",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.479Z",
     "tags": [
       "apple",
       "ios",
@@ -16677,7 +16677,7 @@
     "assetType": "web",
     "url": "https://bugcrowd.com/netflix",
     "descrizione": "Netflix accetta report su servizi streaming, API, account management, content security, DRM bypass",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.479Z",
     "tags": [
       "netflix",
       "streaming",
@@ -16877,7 +16877,7 @@
     "assetType": "mobile",
     "url": "https://hackerone.com/uber",
     "descrizione": "Uber copre: rider app, driver app, eat app, freight, internal tools. Focus su location spoofing, payment bypass, driver impersonation",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.479Z",
     "tags": [
       "uber",
       "mobile",
@@ -17050,7 +17050,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/airbnb",
     "descrizione": "Airbnb copre accommodation platform, payments, host/guest interactions, calendar manipulation, listing approval bypass",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "airbnb",
       "hospitality",
@@ -17250,7 +17250,7 @@
     "assetType": "api",
     "url": "https://hackerone.com/coinbase",
     "descrizione": "Coinbase exchange accetta bug su web, mobile, API, wallet, exchange. Focus su crypto theft prevention, account takeover, withdrawal bypass",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "coinbase",
       "crypto",
@@ -17435,7 +17435,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/slack",
     "descrizione": "Slack accetta bug su: workspace security, message access, file sharing, OAuth apps, integration permissions",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "slack",
       "communication",
@@ -17635,7 +17635,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/twitter",
     "descrizione": "Twitter/X copre la piattaforma social, API, mobile app, account security, tweet manipulation, ad platform",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "twitter",
       "x",
@@ -17836,7 +17836,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/facebook",
     "descrizione": "Meta copre Facebook, Instagram, WhatsApp, Messenger, Oculus, Meta Quest. Focus su privacy bypass, account takeover, cross-product bugs",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "meta",
       "facebook",
@@ -18038,7 +18038,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/reddit",
     "descrizione": "Reddit copre la piattaforma social, mod tools, awards, ads, community management, user data",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "reddit",
       "social",
@@ -18238,7 +18238,7 @@
     "assetType": "web",
     "url": "https://bughunters.google.com/about/rules/5428186903732224/youtube-and-youtube-tv-vulnerability-reward-program",
     "descrizione": "YouTube via Google VRP. Focus su: account takeover, comment XSS, video privacy bypass, channel hijack, monetization bugs",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "youtube",
       "google",
@@ -18380,7 +18380,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/linkedin",
     "descrizione": "LinkedIn copre social network professionale, jobs, recruiter tools, premium features, OAuth, mobile app",
-    "dataCreazione": "2026-12-26T12:21:20.718Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "linkedin",
       "social",
@@ -18581,7 +18581,7 @@
     "assetType": "web",
     "url": "https://hackerone.com/dropbox",
     "descrizione": "Dropbox copre cloud storage, file sharing, sync client, OAuth, API, desktop & mobile apps",
-    "dataCreazione": "2026-12-26T12:21:20.719Z",
+    "dataCreazione": "2026-12-27T12:36:03.480Z",
     "tags": [
       "dropbox",
       "storage",
