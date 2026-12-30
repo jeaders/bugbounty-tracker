@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-29T14:28:31.674Z",
+  "lastUpdate": "2026-12-30T13:36:33.532Z",
   "totalBounties": 122,
   "totalPayout": 820169,
   "byProgram": {
@@ -18,9 +18,9 @@
   },
   "bySeverity": {
     "medium": 30,
-    "high": 59,
-    "low": 8,
-    "critical": 25
+    "high": 65,
+    "low": 5,
+    "critical": 22
   },
-  "scrapeDurationMs": 2176
+  "scrapeDurationMs": 5072
 }
